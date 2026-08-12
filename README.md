@@ -2,31 +2,16 @@
   <img src="./github-profile-banner.png" alt="Ekaterina Kuzmina — Android Developer" width="100%">
 </p>
 
-<br>
-
-<h2 align="center">✦ A little about me ✦</h2>
+<h3 align="center">✦ A little about me ✦</h3>
 
 <p align="center">
-  Android Developer with 4+ years of commercial experience building, maintaining and evolving production applications.
-</p>
-
-<p align="center">
-  I work across the full Android development lifecycle — from architecture and UI to hardware integrations,
-  automated testing and CI/CD.
-</p>
-
-<p align="center">
-  Experienced with complex Android systems involving NFC, RFID, QR, biometrics, USB and device-specific hardware.
-</p>
-
-<p align="center">
+  Android Developer with 4+ years of commercial experience building, maintaining and evolving production applications.<br>
+  I work across complex Android development tasks — from architecture and UI to hardware integrations, automated testing and CI/CD.<br>
+  Experienced with complex Android systems involving NFC, RFID, QR, biometrics, USB and device-specific hardware.<br>
   I care about clean architecture, maintainable code, thoughtful engineering and reliable delivery.
 </p>
 
-<br>
-<br>
-
-<h2 align="center">✦ What I work with ✦</h2>
+<h3 align="center">✦ What I work with ✦</h3>
 
 <table align="center">
   <tr>
@@ -59,30 +44,18 @@
   </tr>
 </table>
 
-<br>
-
-<h2 align="center">✦ Engineering focus ✦</h2>
+<h3 align="center">✦ Engineering strengths ✦</h3>
 
 <p align="center">
   Solving complex production issues &nbsp;✦&nbsp;
   Designing maintainable architecture &nbsp;✦&nbsp;
-  Building reliable automated test suites
-</p>
-
-<p align="center">
+  Building reliable automated test suites<br>
   Android ↔ hardware integrations &nbsp;✦&nbsp;
   Device-specific debugging &nbsp;✦&nbsp;
   Legacy code improvement & refactoring
 </p>
 
-<br>
-
 <p align="center">
-  <b>600+ automated tests</b> written for production Android projects and critical business scenarios.
-</p>
-
-<p align="center">
+  <b>600+ automated tests</b> written for production Android projects and critical business scenarios.<br>
   <i>Building Android applications engineered to stay reliable beyond the happy path.</i>
 </p>
-
-<br>
